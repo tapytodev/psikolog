@@ -1,0 +1,137 @@
+{
+  "nav": {
+    "logo": "Dr. Elif Arslan",
+    "links": [
+      {
+        "label": "Hakkımda",
+        "href": "#hakkimda"
+      },
+      {
+        "label": "İletişim",
+        "href": "#iletisim"
+      }
+    ],
+    "cta": {
+      "label": "Randevu Al",
+      "href": "#iletisim"
+    }
+  },
+  "hero": {
+    "eyebrow": "Klinik Psikolog",
+    "title": "Sessizce dinlenmeye ihtiyacın var.",
+    "highlight": "dinlenmeye",
+    "description": "Yetişkinlerle bireysel psikoterapi üzerine çalışıyorum. Kaygı, ilişki zorlukları ve tükenmişlik gibi konularda, aceleye getirmeden ilerleyen bir terapi süreci sunuyorum.",
+    "primaryCta": {
+      "label": "İlk görüşmeyi planla",
+      "href": "#iletisim"
+    },
+    "secondaryCta": {
+      "label": "Hakkımda",
+      "href": "#hakkimda"
+    },
+    "image": "https://images.unsplash.com/photo-1604881991720-f91add269bed?w=1200&q=80",
+    "imageAlt": "Doğal ışıkla aydınlanmış sakin bir danışmanlık odası",
+    "meta": [
+      {
+        "label": "Uzmanlık",
+        "value": "Bireysel Terapi"
+      },
+      {
+        "label": "Yaklaşım",
+        "value": "Psikodinamik"
+      },
+      {
+        "label": "Seans",
+        "value": "Online & Yüz yüze"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Hakkımda",
+    "title": "On yılı aşkın süredir terapi odasında.",
+    "paragraphs": [
+      "İstanbul Üniversitesi Psikoloji bölümünden mezun olduktan sonra klinik psikoloji yüksek lisansımı Boğaziçi Üniversitesi'nde tamamladım. Uzmanlık alanım yetişkinlerle bireysel psikoterapi.",
+      "Çalışmalarımı psikodinamik yönelimle sürdürüyorum; danışanın kendi hikâyesini yavaşça, kendi ritminde konuşabileceği bir alan açmayı önemsiyorum."
+    ],
+    "image": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=900&q=80",
+    "imageAlt": "Dr. Elif Arslan portresi",
+    "credentials": [
+      {
+        "title": "Klinik Psikoloji YL",
+        "detail": "Boğaziçi Üniversitesi"
+      },
+      {
+        "title": "Psikoloji Lisans",
+        "detail": "İstanbul Üniversitesi"
+      },
+      {
+        "title": "Psikodinamik Formasyon",
+        "detail": "İstanbul Psikanaliz Derneği"
+      },
+      {
+        "title": "TPD Üyesi",
+        "detail": "Türk Psikologlar Derneği"
+      }
+    ],
+    "areas": [
+      "Kaygı bozuklukları",
+      "Depresyon",
+      "İlişki ve bağlanma",
+      "Tükenmişlik",
+      "Yas süreci",
+      "Kimlik ve anlam arayışı"
+    ]
+  },
+  "footer": {
+    "id": "iletisim",
+    "eyebrow": "İletişim",
+    "title": "İlk görüşme için yazabilirsin.",
+    "description": "Mesajına 48 saat içinde dönüş yapıyorum. İlk görüşme birbirimizi tanımak ve çalışıp çalışmayacağımıza birlikte karar vermek için.",
+    "email": "elif@klinikpsikolog.com",
+    "phone": "+90 212 000 00 00",
+    "address": "Teşvikiye Cad. No: 00, Nişantaşı / İstanbul",
+    "hours": "Pzt – Cum · 10:00 – 19:00",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "#"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2025 Dr. Elif Arslan. Tüm hakları saklıdır."
+  },
+  "seo": {
+    "siteName": "Dr. Elif Arslan",
+    "title": "Dr. Elif Arslan — Klinik Psikolog · Bireysel Psikoterapi",
+    "titleTemplate": "%s · Dr. Elif Arslan",
+    "description": "Klinik psikolog Dr. Elif Arslan. Yetişkinlerle psikodinamik yönelimli bireysel psikoterapi. Online ve Nişantaşı ofisinde seanslar.",
+    "keywords": [
+      "klinik psikolog",
+      "psikoterapi",
+      "bireysel terapi",
+      "online terapi",
+      "kaygı terapisi",
+      "psikodinamik terapi",
+      "Nişantaşı psikolog"
+    ],
+    "siteUrl": "https://dr-elif-arslan.tapy.dev",
+    "locale": "tr_TR",
+    "author": "Dr. Elif Arslan",
+    "themeColor": "#4a6b5c",
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "organization": {
+      "name": "Dr. Elif Arslan — Klinik Psikolog",
+      "logo": "/icon",
+      "description": "Bireysel psikoterapi, psikodinamik yönelim.",
+      "sameAs": []
+    },
+    "routes": [
+      "/"
+    ]
+  }
+}
